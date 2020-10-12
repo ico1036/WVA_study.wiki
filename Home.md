@@ -1,4 +1,4 @@
-# Search for WZG production 위키 입니다  
+# Search for WZG production 위키 
 
 ## 샘플생성  
 
