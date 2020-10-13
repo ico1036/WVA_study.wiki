@@ -14,7 +14,7 @@ echo "$VO_CMS_SW_DIR $SCRAM_ARCH"
 source $VO_CMS_SW_DIR/cmsset_default.sh
 #voms-proxy-init -voms cms -valid 190:00
 ```  
- - CMSSW version 설치, Environmnet 셋업   
+ - CMSSW version 설치, Environmnet 셋업 (gridpack 작업시 여기는 생략)   
 ```bash
 cmsrel CMSSW_10_2_6
 cd CMSSW_10_2_6/src
