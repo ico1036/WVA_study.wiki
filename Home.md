@@ -44,7 +44,10 @@ cards/example 에서 card 작성 방법의 예시를 볼 수 있다. 자기가 �
 [WZG production 에서 사용되는 card 모음](https://github.com/ico1036/WVA_study/tree/master/Sample_Generation/gridpack/cards)
 ```bash
 ./gridpack_generation.sh 디렉토리 이름 cards/디렉토리
-```
+```  
+[생성된 gridpack 경로](https://github.com/ico1036/WVA_study/blob/master/Sample_Generation/gridpack/gridpack_path.txt)    
+
+
 ### 2. CMS Workflow  
 
 #### GEN-SIM-DIGI-AOD-MINIAOD-NANOAOD 순서로 Data 가공을 진행   
